@@ -1,0 +1,13 @@
+README.md
+setup.py
+cortex/__init__.py
+cortex/config.py
+cortex/logic.py
+cortex/main.py
+cortex/tui.py
+cortex_cli.egg-info/PKG-INFO
+cortex_cli.egg-info/SOURCES.txt
+cortex_cli.egg-info/dependency_links.txt
+cortex_cli.egg-info/entry_points.txt
+cortex_cli.egg-info/requires.txt
+cortex_cli.egg-info/top_level.txt
